@@ -42,5 +42,5 @@ while(" " in board):
     else:
         i-=1
 
-    
+    #### Does not work good currently :(
 
