@@ -3,7 +3,7 @@ import numpy as n
 board=[" "," "," "," "," "," "," "," "," "]
 moves1=[]
 moves2=[]
-f=1
+f=0
 def getmove(p):
     print(f"\nPlayer {i}, enter your move")
     x=int(input(" :"))
@@ -31,7 +31,7 @@ while(" " in board):
     for a in winCondition:
         for b in a:
             if (i==1&(b not in moves1)&(len(moves1)>2) or i==2&(b not in moves2)&(len(moves2)>2)):
-                f=0
+                f=1
                 break
            
     if(f==1):
@@ -42,5 +42,5 @@ while(" " in board):
     else:
         i-=1
 
-    #### Does not work good currently :(
+
 
